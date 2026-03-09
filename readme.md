@@ -8,7 +8,7 @@ This repository contains an end-to-end pipeline that fetches multispectral satel
 
 Note: Due to GitHub's individual file size limits (100MB), the large NumPy datasets used for training are hosted on Google Drive.
 
-Download Data: Google Drive Folder
+Download Data: [Google Drive Folder](https://drive.google.com/drive/folders/1mWem_HalCzSBtPrakftSsduoH7sD8t7m)
 
 Setup: Download the .npy files and place them in a folder named data/ within the project root directory.
 
